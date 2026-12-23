@@ -1,0 +1,19 @@
+{
+  "name": "mindline",
+  "version": "0.1.0",
+  "description": "See any note as a mind map. Headings and lists become branches you can fold, click and export. Optional Pro AI maps.",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "test": "node esbuild.test.mjs && node --test test-dist/*.mjs"
+  },
+  "author": "E:LAB",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "esbuild-wasm": "^0.24.0",
+    "obsidian": "latest",
+    "tslib": "^2.6.0",
+    "typescript": "^5.6.0"
+  }
+}

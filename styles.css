@@ -1,0 +1,148 @@
+.mindline-view {
+	display: flex;
+	flex-direction: column;
+	padding: 0;
+	overflow: hidden;
+}
+
+.mindline-toolbar {
+	display: flex;
+	align-items: center;
+	gap: 2px;
+	padding: 6px 8px;
+	border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.mindline-spacer {
+	flex: 1;
+}
+
+.mindline-ai {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	font-size: var(--font-ui-small);
+	padding: 4px 10px;
+	height: auto;
+}
+
+.mindline-ai-icon {
+	display: flex;
+	color: var(--text-accent);
+}
+
+.mindline-ai-icon svg {
+	width: 14px;
+	height: 14px;
+}
+
+.mindline-stage {
+	flex: 1;
+	min-height: 0;
+	position: relative;
+	overflow: hidden;
+}
+
+.mindline-svg {
+	display: block;
+	touch-action: none;
+	cursor: grab;
+	user-select: none;
+}
+
+.mindline-svg.is-panning {
+	cursor: grabbing;
+}
+
+.mindline-node.is-selected text {
+	font-weight: 700;
+	fill: var(--text-accent);
+}
+
+.mindline-node:hover text {
+	fill: var(--text-accent);
+}
+
+.mindline-empty {
+	padding: 24px 18px;
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+	text-align: center;
+}
+
+.mindline-footer {
+	padding: 5px 10px;
+	border-top: 1px solid var(--background-modifier-border);
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+}
+
+.mindline-embed {
+	height: 360px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	overflow: hidden;
+}
+
+.mindline-modal {
+	width: min(860px, 92vw);
+}
+
+.mindline-preview {
+	height: 320px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	background: var(--background-primary);
+	overflow: hidden;
+	margin-bottom: 10px;
+}
+
+.mindline-text {
+	width: 100%;
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-small);
+	line-height: 1.5;
+	resize: vertical;
+}
+
+.mindline-ideas {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin: 8px 0;
+}
+
+.mindline-idea {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 10px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+}
+
+.mindline-muted {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+
+.mindline-trial {
+	color: var(--text-accent);
+	font-size: var(--font-ui-small);
+}
+
+.mindline-pro-box {
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	padding: 4px 14px;
+	margin-bottom: 8px;
+	background: var(--background-secondary);
+}
+
+.mindline-upgrade ul {
+	padding-left: 1.2em;
+}
+
+.mindline-upgrade li {
+	margin: 4px 0;
+}

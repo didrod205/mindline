@@ -1,0 +1,10 @@
+{
+  "id": "mindline",
+  "name": "Mindline",
+  "version": "0.1.0",
+  "minAppVersion": "1.7.2",
+  "description": "See any note as a mind map. Headings and lists become branches you can fold, click to jump to, and export as PNG or SVG. Optional Pro AI maps.",
+  "author": "E:LAB",
+  "authorUrl": "https://elab-studio.com",
+  "isDesktopOnly": false
+}
