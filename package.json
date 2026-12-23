@@ -1,6 +1,6 @@
 {
   "name": "mindline",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "See any note as a mind map. Headings and lists become branches you can fold, click and export. Optional Pro AI maps.",
   "main": "main.js",
   "scripts": {
