@@ -93,7 +93,7 @@ export default class MindlinePlugin extends Plugin {
 	async saveSettings() {
 		await this.saveData(this.settings);
 		this.app.workspace.getLeavesOfType(VIEW_TYPE).forEach((l) => {
-			if (l.view instanceof MindlineView) l.view.refresh(true);
+			if (l.view instanceof MindlineView) void l.view.refresh(true);
 		});
 	}
 	parseOptions(): ParseOptions {

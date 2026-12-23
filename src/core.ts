@@ -70,7 +70,7 @@ export function parseNote(text: string, title: string, opts: ParseOptions = { he
 	let indentUnit = "";
 	const tab = 4;
 
-	const headAt: number[] = new Array(lines.length).fill(0);
+	const headAt: number[] = Array.from({ length: lines.length }, () => 0);
 	const close = (n: MapNode, line: number) => {
 		n.end = Math.max(n.end, line);
 	};
