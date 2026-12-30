@@ -420,7 +420,7 @@ class MindlineView extends ItemView {
 		}
 		this.footer.show();
 		this.footer.createSpan({ text: this.plugin.trialText() + " · " });
-		this.footer.createEl("a", { text: "Get E:LAB Pro", href: buyUrl("panel") });
+		this.footer.createEl("a", { text: "Get 150 a day with Pro", href: buyUrl("panel") });
 	}
 
 	private toggle(n: MapNode) {
@@ -522,7 +522,7 @@ class AiMapModal extends Modal {
 		});
 		if (this.left) {
 			const r = c.createEl("p", { cls: "mindline-trial", text: this.left + " " });
-			if (this.trial) r.createEl("a", { text: "Get E:LAB Pro", href: buyUrl("result") });
+			if (this.trial) r.createEl("a", { text: "Get 150 a day with Pro", href: buyUrl("result") });
 		}
 		new Setting(c)
 			.addButton((b) =>
@@ -594,7 +594,7 @@ class IdeasModal extends Modal {
 		});
 		if (this.left) {
 			const r = c.createEl("p", { cls: "mindline-trial", text: this.left + " " });
-			if (this.trial) r.createEl("a", { text: "Get E:LAB Pro", href: buyUrl("result") });
+			if (this.trial) r.createEl("a", { text: "Get 150 a day with Pro", href: buyUrl("result") });
 		}
 		new Setting(c)
 			.addButton((b) => b.setButtonText("Cancel").onClick(() => this.close()))
@@ -642,9 +642,9 @@ class UpgradeModal extends Modal {
 			"Turn meeting notes, articles or transcripts into a clean mind map in one click",
 			"Right-click any branch and let AI suggest new ideas under it",
 			"No API key to set up, up to 150 AI requests a day",
-			"The same key also unlocks Vault Tidy Pro, Tapescript Pro, Tighten Pro and Paste Kit Pro",
+			"The same key also unlocks Pro in Vault Tidy, Tapescript, Tighten and Paste Kit",
 		].forEach((t) => ul.createEl("li", { text: t }));
-		c.createEl("p", { cls: "mindline-muted", text: "E:LAB Pro is $4/month or $29/year. One key works in every E:LAB plugin. 30-day money-back guarantee." });
+		c.createEl("p", { cls: "mindline-muted", text: "$29/year ($2.42 a month) or $4/month. 30-day money-back guarantee, cancel anytime. Your key appears right after checkout." });
 		new Setting(c)
 			.addButton((b) =>
 				b.setButtonText("I have a key").onClick(() => {
@@ -654,7 +654,7 @@ class UpgradeModal extends Modal {
 			)
 			.addButton((b) =>
 				b
-					.setButtonText("Get E:LAB Pro")
+					.setButtonText("See plans")
 					.setCta()
 					.onClick(() => {
 						window.open(buyUrl(this.from));
@@ -801,10 +801,10 @@ class MindlineSettingTab extends PluginSettingTab {
 				.addButton((b) => b.setButtonText("Deactivate on this device").onClick(() => void this.deactivate()));
 		} else {
 			box.createEl("p", {
-				text: "The mind map, folding, export and code blocks are free forever and run on your device. Pro adds AI maps (turn any note into a structured map) and AI idea expansion for a branch, which run on our server (Cloudflare). One E:LAB Pro key also unlocks Vault Tidy Pro, Tapescript Pro, Tighten Pro, Paste Kit Pro and future E:LAB plugins.",
+				text: "The mind map, folding, export and code blocks are free forever and run on your device. Pro adds AI maps (turn any note into a structured map) and AI idea expansion for a branch, which run on our server (Cloudflare). One E:LAB Pro key also unlocks Pro in Vault Tidy, Tapescript, Tighten and Paste Kit.",
 			});
 			box.createEl("p", { cls: "mindline-trial", text: `${this.plugin.trialText()} (no key needed, resets at midnight UTC).` });
-			box.createEl("p", { cls: "mindline-muted", text: "$4/month or $29/year · 30-day money-back guarantee · Already have a Vault Tidy Pro key? It works here too." });
+			box.createEl("p", { cls: "mindline-muted", text: "$29/year ($2.42 a month) or $4/month · 30-day money-back guarantee · Already have a Vault Tidy Pro key? It works here too." });
 			let key = "";
 			new Setting(containerEl)
 				.setName("License key")
